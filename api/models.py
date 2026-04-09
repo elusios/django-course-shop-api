@@ -10,7 +10,6 @@ class CategoryResource(ModelResource):
         resource_name = 'categories'
         allowed_methods = ['get']
 
-
 class CourseResource(ModelResource):
 
     class Meta:
